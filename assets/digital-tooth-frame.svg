@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#fff3d2"/>
+      <stop offset=".55" stop-color="#ead3a0"/>
+      <stop offset="1" stop-color="#d6b573"/>
+    </linearGradient>
+  </defs>
+  <path d="M380 27
+    C310 27 249 10 165 10
+    C72 10 22 44 22 119
+    C22 172 48 210 88 247
+    C129 285 153 341 219 341
+    C293 341 328 289 380 289
+    C432 289 467 341 541 341
+    C607 341 631 285 672 247
+    C712 210 738 172 738 119
+    C738 44 688 10 595 10
+    C511 10 450 27 380 27Z"
+    fill="url(#gold)" stroke="#aa8548" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+</svg>

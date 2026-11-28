@@ -1,0 +1,6 @@
+/* Shared subtle image throughout the site; preserve the original hero. */
+#contenu>section:not(#accueil){--section-tint:248,246,239;background-image:linear-gradient(rgba(var(--section-tint),.95),rgba(var(--section-tint),.95)),url('/assets/hero-implant.webp');background-size:cover;background-position:center;background-attachment:fixed}
+#contenu>section.care:not(#accueil){--section-tint:238,236,227}
+#contenu>section.implant-focus:not(#accueil){--section-tint:246,243,237}
+#contenu>section.digital:not(#accueil){--section-tint:16,51,45;background-image:linear-gradient(rgba(var(--section-tint),.95),rgba(var(--section-tint),.95)),url('/assets/hero-implant.webp')}
+@media(max-width:760px){#contenu>section:not(#accueil){background-attachment:scroll;background-position:50% 45%}}

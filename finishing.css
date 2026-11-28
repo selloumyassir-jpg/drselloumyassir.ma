@@ -1,0 +1,37 @@
+/* Shared finishing details for the three language versions. */
+#explorer .explorer-layout{grid-template-columns:1.1fr 1fr}
+#explorer .explorer-stage{min-height:330px}
+#explorer .real-view{height:330px;min-height:330px}
+#explorer .explorer-info{padding:28px}
+.care-explorer .explorer-stage,.care-explorer .real-view{background:#f3efe5}
+.care-explorer .explorer-tools button,.care-explorer .explorer-steps button{min-height:44px}
+.explorer-steps button{transition:background .18s ease,border-color .18s ease,color .18s ease}
+.explorer-steps button:hover:not([aria-pressed=true]){background:#e7e4d8;border-color:#a89770}
+.explorer-description{max-width:54ch;text-wrap:pretty}
+.hero-description{max-width:56ch;text-wrap:pretty}
+.hero-description+.hero-description{margin-top:20px}
+.email-link{overflow-wrap:anywhere}
+.quick-care-grid a{transition:background .2s ease,border-color .2s ease}
+.quick-care-grid a:hover{background:#eae6d9}
+.dialog-close{min-width:44px;min-height:44px;display:grid;place-items:center}
+#booking input,#booking select{font-size:16px;min-height:48px}
+body:has(dialog[open]) .language-switch{visibility:hidden;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+ .finish-enter{animation:finish-enter .55s cubic-bezier(.2,.65,.3,1) both}
+ @keyframes finish-enter{from{opacity:.35;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(max-width:760px){
+ #explorer .explorer-layout{grid-template-columns:1fr}
+ #explorer .explorer-stage{min-height:270px}
+ #explorer .real-view{height:270px;min-height:270px}
+ #explorer .explorer-info{padding:22px}
+ .language-switch{bottom:calc(76px + env(safe-area-inset-bottom))}
+ .language-switch>a,.language-switch>span{min-height:40px}
+ .mobile-cta>a,.mobile-cta>button{min-height:44px}
+ .hero-actions{flex-wrap:wrap;row-gap:18px}
+ .hero-art figcaption{max-width:calc(100% - 10px)}
+ .hero-intro{max-width:42ch}
+ body{padding-bottom:140px}
+ .site-footer{padding-bottom:110px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.finish-enter{animation:none}}

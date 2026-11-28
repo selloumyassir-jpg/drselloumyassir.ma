@@ -1,0 +1,114 @@
+@font-face{font-family:YS Arabic;src:url('/assets/arabic.woff') format('woff');font-display:swap;font-weight:400}
+.language-switch{display:inline-flex;align-items:center;flex-shrink:0;gap:2px;border:1px solid #ccd2c0;padding:3px;line-height:1}
+.language-switch>a,.language-switch>span{display:inline-flex;align-items:center;justify-content:center;min-height:30px;min-width:30px;padding:4px 8px;font-size:10px}
+.language-switch [lang]:not([lang=fr]){font-family:'YS Arabic',Tahoma,Arial,sans-serif;font-size:11px;padding-inline:7px}
+.language-switch [aria-current=page]{color:var(--cream);background:var(--green)}
+.language-switch a:hover{background:#e6e8dc}
+html:is([lang=ar],[lang=ary]){--arabic:'YS Arabic',Tahoma,Arial,sans-serif}
+html:is([lang=ar],[lang=ary]) body{font-family:var(--arabic);font-size:15px;line-height:1.9}
+html:is([lang=ar],[lang=ary]) h1,html:is([lang=ar],[lang=ary]) h2,html:is([lang=ar],[lang=ary]) h3,html:is([lang=ar],[lang=ary]) em{font-family:var(--arabic);font-style:normal;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) h1{font-size:64px;line-height:1.5}
+html:is([lang=ar],[lang=ary]) h2,html:is([lang=ar],[lang=ary]) .cabinet h2,html:is([lang=ar],[lang=ary]) .digital h2{font-size:43px;line-height:1.6;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) .eyebrow,html:is([lang=ar],[lang=ary]) .hero .eyebrow{font-family:var(--arabic);letter-spacing:0;font-size:11px}
+html:is([lang=ar],[lang=ary]) .hero-description{font-size:16px;line-height:1.9;margin-top:20px}
+html:is([lang=ar],[lang=ary]) .hero-intro{font-size:13px;line-height:2}
+html:is([lang=ar],[lang=ary]) .button{font-size:12px;line-height:1.8}
+html:is([lang=ar],[lang=ary]) .nav-appointment{font-size:10px;gap:14px;padding-inline:17px}
+html:is([lang=ar],[lang=ary]) .desktop-nav{font-size:11px;gap:23px}
+html:is([lang=ar],[lang=ary]) .hero-actions .button{font-size:11px}
+html:is([lang=ar],[lang=ary]) .hero-actions .text-link{font-size:11px}
+html:is([lang=ar],[lang=ary]) .hero-art figcaption>span:nth-child(2){font-family:var(--arabic);font-size:22px;line-height:1.8;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) .art-caption-label{font-size:9px;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) .hero-bottom{font-size:10px;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) .hero-bottom>span:nth-child(2){letter-spacing:0;font-size:11px}
+html:is([lang=ar],[lang=ary]) .hero-bottom a{font-size:9px}
+html:is([lang=ar],[lang=ary]) .large-copy{font-size:22px;line-height:1.9}
+html:is([lang=ar],[lang=ary]) .cabinet-copy>p:not(.large-copy){font-size:13px;line-height:2.1}
+html:is([lang=ar],[lang=ary]) .signature{font-family:var(--arabic);font-style:normal;font-size:25px;line-height:1.7;transform:none}
+html:is([lang=ar],[lang=ary]) .doctor-sign>span:last-child{font-size:10px;line-height:2}
+html:is([lang=ar],[lang=ary]) .section-heading>p{line-height:2;font-size:12px}
+html:is([lang=ar],[lang=ary]) .care-card h3{font-size:21px;line-height:1.8;min-height:76px;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) .care-card>p{font-size:12px;line-height:2}
+html:is([lang=ar],[lang=ary]) .care-more{font-size:11px}
+html:is([lang=ar],[lang=ary]) .care-note{font-size:10px;line-height:2}
+html:is([lang=ar],[lang=ary]) .digital-copy>p:not(.eyebrow){font-size:13px;line-height:2}
+html:is([lang=ar],[lang=ary]) .digital-points strong{font-size:13px}
+html:is([lang=ar],[lang=ary]) .digital-points p{font-size:11px;line-height:2}
+html:is([lang=ar],[lang=ary]) .visual-tag{font-size:10px;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) .journey-steps h3{font-size:25px;line-height:1.7}
+html:is([lang=ar],[lang=ary]) .journey-steps p{font-size:12px;line-height:2}
+html:is([lang=ar],[lang=ary]) .faq-list summary{font-size:12px;line-height:2}
+html:is([lang=ar],[lang=ary]) .faq-list details p{font-size:12px;line-height:2.1}
+html:is([lang=ar],[lang=ary]) .contact h2{font-size:46px;line-height:1.6}
+html:is([lang=ar],[lang=ary]) .contact-intro>p:not(.eyebrow){font-size:13px;line-height:2}
+html:is([lang=ar],[lang=ary]) .contact-panel h3{font-size:27px;line-height:1.8}
+html:is([lang=ar],[lang=ary]) .panel-kicker,html:is([lang=ar],[lang=ary]) .contact-row>div>span{font-size:10px;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) .contact-row p{font-size:13px;line-height:2}
+html:is([lang=ar],[lang=ary]) .address-links,html:is([lang=ar],[lang=ary]) .address-links button{font-size:10px}
+html:is([lang=ar],[lang=ary]) .appointment-note{font-size:10px;line-height:2}
+html:is([lang=ar],[lang=ary]) .phone-number,html:is([lang=ar],[lang=ary]) .email-link,html:is([lang=ar],[lang=ary]) .dialog-call{font-family:var(--sans);unicode-bidi:isolate;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) a[dir=ltr]{unicode-bidi:isolate}
+html:is([lang=ar],[lang=ary]) .footer-monogram{font-family:var(--serif)}
+html:is([lang=ar],[lang=ary]) .footer-brand>span:last-child{font-family:var(--arabic);font-size:20px}
+html:is([lang=ar],[lang=ary]) .footer-brand small{font-family:var(--arabic);font-size:9px;letter-spacing:0}
+html:is([lang=ar],[lang=ary]) .footer-top>p{font-family:var(--arabic);font-size:20px;line-height:1.8;font-style:normal}
+html:is([lang=ar],[lang=ary]) .footer-bottom,html:is([lang=ar],[lang=ary]) .footer-bottom button{font-size:10px}
+html:is([lang=ar],[lang=ary]) .dialog-intro{font-size:13px;line-height:2}
+html:is([lang=ar],[lang=ary]) dialog h2,html:is([lang=ar],[lang=ary]) #care-dialog h2,html:is([lang=ar],[lang=ary]) #legal h2{font-size:34px;line-height:1.8}
+html:is([lang=ar],[lang=ary]) .dialog-call{font-size:19px}
+html:is([lang=ar],[lang=ary]) .dialog-divider{font-size:10px}
+html:is([lang=ar],[lang=ary]) form label{font-size:12px}
+html:is([lang=ar],[lang=ary]) form input,html:is([lang=ar],[lang=ary]) form select{font-size:12px}
+html:is([lang=ar],[lang=ary]) .form-explanation,html:is([lang=ar],[lang=ary]) #booking-status{font-size:10px;line-height:2}
+html:is([lang=ar],[lang=ary]) #care-dialog-text,html:is([lang=ar],[lang=ary]) #care-dialog-points{font-size:13px;line-height:2}
+html:is([lang=ar],[lang=ary]) .detail-note{font-size:11px;line-height:2}
+html:is([lang=ar],[lang=ary]) #legal h3{font-size:22px}
+html:is([lang=ar],[lang=ary]) #legal p{font-size:12px;line-height:2}
+[dir=rtl] .skip{left:auto;right:20px}
+[dir=rtl] .button:not(.dialog-call) svg,[dir=rtl] .care-more svg{transform:scaleX(-1)}
+[dir=rtl] .location-arrow{margin-left:0;margin-right:auto}
+[dir=rtl] .hero-art:before{inset:-12px -12px 12px 12px}
+[dir=rtl] .hero-art figcaption{left:30px;right:-33px}
+[dir=rtl] .doctor-sign>span:last-child{border-left:0;border-right:1px solid var(--line);padding-left:0;padding-right:24px}
+[dir=rtl] .care-card{border-right:0;border-left:1px solid #d3d6c9}
+[dir=rtl] .care-card:last-child{border:0}
+[dir=rtl] .journey-steps li{padding:0 0 0 33px}
+[dir=rtl] .journey-steps li+li{padding-right:25px}
+[dir=rtl] .faq-list details p{padding-right:0;padding-left:28px}
+[dir=rtl] .dialog-close{right:auto;left:14px}
+[dir=rtl] #care-dialog-points{padding-left:0;padding-right:18px}
+@media(max-width:1150px){.nav-wrap{gap:16px}.desktop-nav{gap:20px}.brand,.brand img{width:234px}html:is([lang=ar],[lang=ary]) h1{font-size:56px}html:is([lang=ar],[lang=ary]) .desktop-nav{gap:16px;font-size:10px}html:is([lang=ar],[lang=ary]) .nav-appointment{font-size:10px;gap:10px;padding-inline:13px}html:is([lang=ar],[lang=ary]) .care-card h3{font-size:20px}}
+@media(max-width:1050px){.desktop-nav{display:none}.menu-toggle{display:block}.nav-appointment{margin-left:0;margin-inline-start:0}.language-switch{margin-inline-start:auto}}
+@media(max-width:960px){.nav-appointment{margin-left:0;margin-inline-start:0}.language-switch{margin-inline-start:auto}.nav-appointment+.menu-toggle{margin-left:0}[dir=rtl] .hero-art figcaption{right:-20px;left:20px}[dir=rtl] .doctor-sign>span:last-child{padding-right:17px}[dir=rtl] .care-card:nth-child(2){border-left:0}[dir=rtl] .journey-steps li{padding-left:20px}[dir=rtl] .journey-steps li+li{padding-right:15px}html:is([lang=ar],[lang=ary]) h1{font-size:47px}html:is([lang=ar],[lang=ary]) h2,html:is([lang=ar],[lang=ary]) .digital h2{font-size:36px}html:is([lang=ar],[lang=ary]) .care-card h3{font-size:24px;min-height:0}html:is([lang=ar],[lang=ary]) .hero-art figcaption>span:nth-child(2){font-size:20px}}
+@media(max-width:720px){.nav-wrap{gap:9px}.brand,.brand img{width:184px}.language-switch{margin-inline-start:auto}.language-switch>a,.language-switch>span{padding:3px 6px;min-height:29px;min-width:25px}.language-switch [lang]:not([lang=fr]){font-size:10px;padding-inline:5px}.menu-toggle{padding:10px 3px;margin-left:0}.menu-toggle span{width:23px}html:is([lang=ar],[lang=ary]) h1{font-size:52px;line-height:1.6}html:is([lang=ar],[lang=ary]) h2,html:is([lang=ar],[lang=ary]) .cabinet h2,html:is([lang=ar],[lang=ary]) .digital h2,html:is([lang=ar],[lang=ary]) .contact h2{font-size:36px;line-height:1.8}html:is([lang=ar],[lang=ary]) .hero .eyebrow{font-size:10px}html:is([lang=ar],[lang=ary]) .hero-actions{gap:18px}html:is([lang=ar],[lang=ary]) .hero-actions .button{font-size:11px;padding-inline:16px}html:is([lang=ar],[lang=ary]) .hero-actions .text-link{font-size:11px;gap:9px}html:is([lang=ar],[lang=ary]) .hero-description{font-size:14px}html:is([lang=ar],[lang=ary]) .hero-intro{font-size:12px}html:is([lang=ar],[lang=ary]) .hero-bottom>span:nth-child(2){font-size:10px}html:is([lang=ar],[lang=ary]) .hero-bottom a{font-size:9px}html:is([lang=ar],[lang=ary]) .care-card h3{font-size:20px;min-height:76px;line-height:1.9}html:is([lang=ar],[lang=ary]) .care-card>p{font-size:11px}html:is([lang=ar],[lang=ary]) .care-card{padding-inline:18px}html:is([lang=ar],[lang=ary]) .care-more{font-size:10px}html:is([lang=ar],[lang=ary]) .visual-tag{font-size:9px}html:is([lang=ar],[lang=ary]) .footer-brand>span:last-child{font-size:18px}html:is([lang=ar],[lang=ary]) .footer-brand small{font-size:8px}html:is([lang=ar],[lang=ary]) .back-top{font-size:9px}html:is([lang=ar],[lang=ary]) .mobile-cta>a,html:is([lang=ar],[lang=ary]) .mobile-cta>button{font-size:11px}html:is([lang=ar],[lang=ary]) .dialog-divider{font-size:9px}[dir=rtl] .hero-art{margin-left:0;margin-right:13px}[dir=rtl] .hero-art:before{inset:-10px -10px 10px 10px}[dir=rtl] .hero-art figcaption{left:23px;right:-13px}[dir=rtl] .doctor-sign>span:last-child{padding-right:25px}[dir=rtl] .journey-steps li,[dir=rtl] .journey-steps li+li{padding:0}[dir=rtl] .dialog-close{left:10px}[dir=rtl] .footer-bottom button{margin-left:0;margin-right:auto}}
+@media(max-width:380px){.nav-wrap{gap:7px}.brand,.brand img{width:168px}.menu-toggle{padding:10px 2px}html[lang=fr] h1{font-size:54px}html:is([lang=ar],[lang=ary]) h1{font-size:46px}html:is([lang=ar],[lang=ary]) .hero-actions{gap:13px}html:is([lang=ar],[lang=ary]) .hero-actions .button{font-size:10px;padding-inline:12px;gap:11px}html:is([lang=ar],[lang=ary]) .hero-actions .text-link{font-size:10px}html:is([lang=ar],[lang=ary]) .care-card h3{font-size:18px}html:is([lang=ar],[lang=ary]) .contact-panel{padding-inline:22px}}
+
+@media(max-width:720px){html{scroll-padding-top:132px}.nav-wrap{display:grid;grid-template-columns:1fr auto;gap:0 16px;min-height:115px;padding-bottom:10px}.brand,.brand img{width:218px}.menu-toggle{grid-column:2;grid-row:1;margin:0;padding:10px 4px}.language-switch{grid-column:1 / -1;grid-row:2;justify-self:center;margin:0}.language-switch>a,.language-switch>span{min-height:30px;min-width:34px;padding:4px 10px}.language-switch [lang]:not([lang=fr]){font-size:11px;padding-inline:10px}}
+@media(max-width:380px){.brand,.brand img{width:210px}.nav-wrap{column-gap:8px}}
+
+/* Persistent language choice, in the same order for every locale. */
+.language-switch{position:fixed!important;bottom:max(20px,env(safe-area-inset-bottom));left:50%;right:auto;transform:translateX(-50%);z-index:90;display:flex!important;direction:ltr;background:#fbf9f2f5;border:1px solid #c2ad75;border-radius:999px;padding:6px;gap:4px;box-shadow:0 7px 28px #102e2830;backdrop-filter:blur(12px);white-space:nowrap}
+.language-switch>a,.language-switch>span{font-size:12px;min-height:38px;padding:7px 13px;border-radius:999px}
+.language-switch [lang]:not([lang=fr]){font-size:15px;padding-inline:14px}
+.language-switch a:focus-visible{outline:2px solid #9b7d35;outline-offset:2px}
+body{padding-bottom:82px}
+html:is([lang=ar],[lang=ary]) body{font-family:Tahoma,'YS Arabic',Arial,sans-serif;font-size:17px;line-height:1.95}
+html:is([lang=ar],[lang=ary]){--arabic:Tahoma,'YS Arabic',Arial,sans-serif}
+html:is([lang=ar],[lang=ary]) p{font-size:16px!important;line-height:1.95!important;letter-spacing:0!important}
+html:is([lang=ar],[lang=ary]) .hero-description{font-size:20px!important}
+html:is([lang=ar],[lang=ary]) h1{font-size:clamp(36px,4.5vw,60px);line-height:1.5;font-weight:700}
+html:is([lang=ar],[lang=ary]) h2{font-size:clamp(29px,3.3vw,42px)!important;line-height:1.55!important}
+html:is([lang=ar],[lang=ary]) .care-card h3{min-height:0;font-size:23px;line-height:1.65}
+html:is([lang=ar],[lang=ary]) .care-more,html:is([lang=ar],[lang=ary]) .faq-list summary{font-size:16px;line-height:1.8}
+html:is([lang=ar],[lang=ary]) .desktop-nav{font-size:14px}
+@media(max-width:600px){.language-switch{bottom:max(12px,env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}.language-switch>a,.language-switch>span{padding-inline:10px}html:is([lang=ar],[lang=ary]) .hero-intro{font-size:16px!important}}
+
+/* Flowing Naskh letterforms, identical on every device. */
+@font-face{font-family:'YS Naskh';src:url('/assets/naskh-regular.ttf') format('truetype');font-style:normal;font-weight:400 500;font-display:swap}
+@font-face{font-family:'YS Naskh';src:url('/assets/naskh-bold.ttf') format('truetype');font-style:normal;font-weight:600 900;font-display:swap}
+html:is([lang=ar],[lang=ary]){--arabic:'YS Naskh',serif}
+html:is([lang=ar],[lang=ary]) body{font-family:'YS Naskh',serif}
+html:is([lang=ar],[lang=ary]) :is(button,input,select,textarea){font-family:inherit}
+html:is([lang=ar],[lang=ary]) :is(h1,h2,h3,em){font-family:'YS Naskh',serif;font-weight:700;font-synthesis:none}
+html:is([lang=ar],[lang=ary]) h1{line-height:1.45}
+.language-switch [lang]:not([lang=fr]){font-family:'YS Naskh',serif;font-size:18px;line-height:1.5}

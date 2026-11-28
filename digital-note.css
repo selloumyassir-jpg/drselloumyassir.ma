@@ -1,0 +1,29 @@
+.digital-note {
+  padding: 32px 0 12px;
+  background: var(--cream);
+}
+
+.digital-note-inner {
+  max-width: 760px;
+  min-height: 335px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  padding: 40px clamp(30px, 11vw, 112px) 86px;
+  background: url('/assets/digital-tooth-frame.svg?v=3') center / 100% 100% no-repeat;
+  text-align: center;
+}
+
+.digital-note .eyebrow { color: #756039; margin: 0 0 8px; font-size: 9px; }
+.digital-note h2 { font-size: clamp(25px, 2.5vw, 36px); line-height: 1.18; letter-spacing: -.6px; }
+.digital-note h2 em { color: var(--green); }
+.digital-note-detail > p { max-width: 46ch; margin: 0 auto 8px; font-size: 13px; line-height: 1.7; color: #536559; }
+.digital-note .text-link { font-size: 12px; gap: 15px; min-height: 44px; }
+html:is([lang=ar],[lang=ary]) .digital-note h2 { font-size: clamp(25px, 2.5vw, 34px) !important; }
+
+@media (max-width: 600px) {
+  .digital-note { padding: 22px 0 0; }
+  .digital-note-inner { min-height: 315px; padding: 38px 12% 72px; gap: 10px; }
+  .digital-note h2 { font-size: 23px; }
+}

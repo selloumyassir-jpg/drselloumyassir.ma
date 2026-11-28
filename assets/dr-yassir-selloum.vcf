@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Selloum;Yassir;;Dr;
+FN:Dr Yassir Selloum
+ORG:Cabinet dentaire Dr Yassir Selloum
+TITLE:Chirurgien-dentiste
+TEL;TYPE=WORK,VOICE:+212630065956
+EMAIL;TYPE=WORK:Cabinetdrselloumyassir@gmail.com
+ADR;TYPE=WORK:;;746 boulevard Al Moukawama Qods;Khouribga;;;Maroc
+URL:https://drselloumyassir.ma/
+GEO:32.88597;-6.92470
+END:VCARD

@@ -1,0 +1,52 @@
+.contact-qr {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.contact-qr img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  max-width: 100%;
+  object-fit: contain;
+  border: 1px solid var(--line);
+}
+.contact-qr > div { flex: 1 1 145px; }
+.contact-qr strong { font-size: 15px; }
+.contact-qr p { margin: 6px 0; font-size: 13px; line-height: 1.6; }
+
+.hero-contact-actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 3vw, 28px);
+  margin-top: 26px;
+}
+.hero-contact-actions .hero-actions {
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  margin-top: 0;
+  gap: 12px;
+}
+.hero-contact-actions .hero-actions :is(.button, .text-link) {
+  max-width: 100%;
+  white-space: normal;
+}
+.hero-contact-qr {
+  flex: 0 0 auto;
+  width: clamp(132px, 35vw, 146px);
+  text-align: center;
+  color: var(--cream);
+  font-size: 12px;
+  line-height: 1.4;
+}
+.hero-contact-qr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 6px;
+  background: white;
+}

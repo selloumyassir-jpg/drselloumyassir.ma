@@ -1,0 +1,39 @@
+h1,
+h2,
+h3,
+h4 {
+  margin-inline: auto;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.section-heading {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  margin-bottom: clamp(28px, 4vw, 46px);
+  text-align: center;
+}
+
+.section-heading > p {
+  max-width: 58ch;
+  margin: 0;
+  padding: 0;
+}
+
+:is(.quick-care-heading, .care-grouped-heading, .explorer-intro) {
+  text-align: center;
+}
+
+:is(.quick-care-heading, .care-grouped-heading, .explorer-intro) > p:not(.eyebrow) {
+  max-width: 62ch;
+  margin-inline: auto;
+}
+
+:is(.hero-copy, .cabinet-grid > div, .digital-copy, .faq-grid > div, .contact-intro, #implantologie > .container) > .eyebrow {
+  text-align: center;
+}
+
+.implant-hub-copy > :is(h3, .eyebrow) {
+  align-self: center;
+}

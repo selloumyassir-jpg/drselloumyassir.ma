@@ -1,0 +1,47 @@
+.prosthetics {
+  background: var(--cream);
+  scroll-margin-top: 1rem;
+}
+
+.prosthetics h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+
+.prosthetics-intro {
+  max-width: 65ch;
+  margin: .6rem auto 1.5rem;
+  text-align: center;
+}
+
+.prosthetics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.prosthetic-card {
+  padding: 1rem;
+  border: 1px solid #d8caae;
+  background: #fbf9f3;
+}
+
+.prosthetic-photo {
+  position: relative;
+  aspect-ratio: 1.45;
+  background: var(--photo-frame-background);
+  border: var(--photo-frame-border);
+  border-radius: var(--photo-frame-radius);
+  overflow: hidden;
+}
+
+.prosthetic-photo img {
+  position: absolute;
+  inset: 7%;
+  width: 86%;
+  height: 86%;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.prosthetic-card h4 { margin: .9rem 0 .5rem; font-size: 1.1rem; }
+.prosthetic-card p { font-size: .92rem; line-height: 1.65; }
+.prosthetics-caption { text-align: center; font-size: .8rem; color: var(--muted); }

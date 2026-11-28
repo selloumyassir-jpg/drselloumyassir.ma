@@ -1,0 +1,54 @@
+#soins .care-heading-logo {
+  position: relative;
+  padding-inline: min(33%, 430px);
+}
+
+.care-logo-animation {
+  position: absolute;
+  inset-inline-end: 0;
+  top: 50%;
+  width: min(33%, 430px);
+  height: auto;
+  object-fit: contain;
+  opacity: .85;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .care-logo-animation { animation: care-logo-appear 8s ease-in-out infinite; }
+  @keyframes care-logo-appear {
+    0%, 100% { opacity: 0; transform: translateY(-50%) scale(.96); }
+    25%, 65% { opacity: 1; transform: translateY(-50%) scale(1); }
+    88% { opacity: 0; transform: translateY(-50%) scale(.96); }
+  }
+}
+
+@media (max-width: 1200px) {
+  #soins .care-heading-logo { padding-inline: 0; }
+  .care-logo-animation {
+    position: static;
+    width: min(420px, 94%);
+    margin: 0 auto 8px;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes care-logo-appear {
+      0%, 100% { opacity: 0; transform: scale(.96); }
+      25%, 65% { opacity: 1; transform: scale(1); }
+      88% { opacity: 0; transform: scale(.96); }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #cabinet .signature {
+    animation: cabinet-signature-appear 8s ease-in-out infinite;
+  }
+
+  @keyframes cabinet-signature-appear {
+    0%, 100% { opacity: 0; }
+    25%, 65% { opacity: 1; }
+    88% { opacity: 0; }
+  }
+}

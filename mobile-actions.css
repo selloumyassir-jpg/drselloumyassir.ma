@@ -1,0 +1,43 @@
+.mobile-actions { display: none; }
+
+@media (max-width: 760px) {
+  body { padding-bottom: calc(130px + env(safe-area-inset-bottom)); }
+  .language-switch { bottom: calc(68px + env(safe-area-inset-bottom)); }
+
+  .mobile-actions {
+    position: fixed;
+    z-index: 100;
+    isolation: isolate;
+    pointer-events: auto;
+    inset-inline: 0;
+    bottom: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1.4fr;
+    gap: 5px;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    border-top: 1px solid #c2ad75;
+    background: var(--cream);
+  }
+
+  .mobile-actions > :is(a, button) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-height: 48px;
+    padding: 4px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--green);
+    font-size: 12px;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .mobile-cta { display: none; }
+  .mobile-actions > :is(a, button) { position: relative; touch-action: manipulation; pointer-events: auto; }
+  .mobile-actions svg { pointer-events: none; width: 16px; height: 16px; }
+  .mobile-actions > button { background: var(--green); color: var(--cream); }
+  body:has(dialog[open]) .mobile-actions { visibility: hidden; }
+}
