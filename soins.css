@@ -1,0 +1,29 @@
+@font-face{font-family:"S-Serif";src:url(/assets/serif.otf) format("opentype");font-display:swap}
+@font-face{font-family:"S-Sans";src:url(/assets/sans.otf) format("opentype");font-display:swap}
+:root{--green:#153c35;--gold:#b8955a;--ivory:#f7f3ea;--ink:#1d2b28}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:"S-Sans",system-ui,sans-serif;line-height:1.6}
+a{color:var(--green)}
+.s-head{display:flex;align-items:center;justify-content:space-between;padding:14px 5vw;background:#fff;border-bottom:1px solid #e6dfd0;position:sticky;top:0;z-index:5}
+.s-logo img{height:52px;width:auto;display:block}
+.s-cta{background:var(--green);color:#fff;text-decoration:none;padding:10px 18px;border-radius:4px;font-size:.9rem}
+.s-nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding:12px 5vw;background:var(--green)}
+.s-nav a{color:#efe6d3;text-decoration:none;font-size:.85rem;padding:6px 12px;border:1px solid rgba(239,230,211,.3);border-radius:20px}
+.s-nav a[aria-current]{background:var(--gold);border-color:var(--gold);color:#fff}
+main{max-width:980px;margin:0 auto;padding:28px 5vw 40px}
+.s-crumb{font-size:.82rem;opacity:.7;margin:0 0 18px}
+.s-kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--gold);font-weight:600;margin:0}
+h1{font-family:"S-Serif",Georgia,serif;font-weight:400;color:var(--green);font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:.2em 0 .4em}
+.s-intro{font-size:1.12rem;max-width:44em;margin-bottom:28px}
+h2{font-family:"S-Serif",Georgia,serif;font-weight:400;color:var(--green);font-size:1.6rem;margin:0 0 .3em}
+.s-block{background:#fff;border:1px solid #e6dfd0;border-radius:10px;padding:24px;margin:18px 0;display:grid;gap:18px}
+.s-imgs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.s-imgs img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:var(--ivory)}
+.s-imgs.n1{max-width:520px}
+.s-note{font-size:.85rem;opacity:.7;text-align:center;margin:26px 0}
+.s-contact{background:var(--green);color:#fff;border-radius:10px;padding:28px;text-align:center}
+.s-contact h2{color:#fff}
+.s-btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px}
+.s-btns a{background:var(--gold);color:#fff;text-decoration:none;padding:12px 18px;border-radius:4px;font-weight:600}
+.s-foot{text-align:center;font-size:.82rem;padding:20px;opacity:.7}
+@media (min-width:760px){.s-block{grid-template-columns:1fr 1.2fr;align-items:center}.s-block:not(:has(.s-imgs)){grid-template-columns:1fr}}
