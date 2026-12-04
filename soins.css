@@ -41,3 +41,4 @@ h2{font-family:"S-Serif",Georgia,serif;font-weight:400;color:var(--green);font-s
 .s-steps p{margin:0;font-size:.92rem;opacity:.9}
 .s-dig-img{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:10px;margin-top:18px}
 @media (max-width:640px){.s-head{grid-template-columns:1fr}.s-logo{grid-column:1}.s-cta{grid-column:1;grid-row:3;justify-self:center}}
+.s-inhouse{display:inline-block;margin:6px 0 0;padding:8px 14px;border:1px solid var(--gold);border-radius:30px;color:#fff;font-weight:600;font-size:.95rem;background:rgba(184,149,90,.18)}
